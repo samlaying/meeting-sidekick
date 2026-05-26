@@ -1,0 +1,27 @@
+:root {
+  --bg: #0c0c0c;
+  --surface: #161616;
+  --surface-hover: #1c1c1c;
+  --border: #252525;
+
+  --text-primary: #e8e4de;
+  --text-secondary: #8a8580;
+  --text-muted: #555;
+
+  --accent: #f59e0b;
+  --accent-subtle: rgba(245, 158, 11, 0.1);
+
+  --type-ask: #f59e0b;
+  --type-add: #3b82f6;
+  --type-stance: #10b981;
+
+  --danger: #ef4444;
+  --success: #10b981;
+
+  --font-display: 'DM Serif Display', 'Noto Serif SC', serif;
+  --font-body: 'DM Mono', 'LXGW WenKai', monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}

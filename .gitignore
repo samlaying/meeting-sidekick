@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+dist/
+*.db
+data/audio_tmp/
+.env
+*.egg-info/
+.pytest_cache/
+.DS_Store
